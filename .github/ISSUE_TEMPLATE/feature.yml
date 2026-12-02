@@ -1,0 +1,46 @@
+
+name: Nova funcionalidade
+description: Propor ou implementar uma funcionalidade.
+title: "[FEATURE] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição
+      description: O que precisa ser desenvolvido?
+      placeholder: Descreva a funcionalidade.
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Critérios de aceitação
+      description: Como saberemos que está funcionando?
+      placeholder: |
+        - [ ] Critério 1
+        - [ ] Critério 2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Mobile
+        - Backend
+        - Admin
+        - Database
+        - Infrastructure
+        - QA
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependências e observações
+      description: Issues relacionadas ou requisitos técnicos.
